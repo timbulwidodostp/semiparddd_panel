@@ -1,6 +1,8 @@
 # semiparddd_panel
 Semiparametric triple-difference estimators for causal inference in panel data estimation Use semiparddd_panel (semiparddd) With (In) R Software
 
+https://www.youtube.com/watch?v=AZTY-OGvXBs
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
